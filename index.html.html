@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOIR & GOLD FEASTS — December Exclusive</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090B',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3D478',
+              amber: '#F59E0B',
+              dark: '#997A15'
+            },
+            royal: {
+              DEFAULT: '#7C3AED',
+              deep: '#4C1D95'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F4F4F6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(24, 24, 29, 0.9) 0%, rgba(13, 13, 17, 0.96) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(212, 175, 55, 0.45);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.8), 0 0 22px -6px rgba(212, 175, 55, 0.16);
+    }
+
+    .royal-platter-card {
+      background: linear-gradient(135deg, rgba(32, 22, 54, 0.85) 0%, rgba(15, 13, 22, 0.96) 55%, rgba(36, 28, 12, 0.88) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      box-shadow: 0 24px 48px -12px rgba(124, 58, 237, 0.25), 0 0 28px rgba(212, 175, 55, 0.12);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F8E4A0 0%, #D4AF37 50%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #D4AF37 0%, #B88E1E 100%);
+      color: #09090B;
+      transition: all 0.2s ease;
+    }
+
+    .gold-btn:hover {
+      background: linear-gradient(135deg, #E8C547 0%, #D4AF37 100%);
+      box-shadow: 0 8px 24px -4px rgba(212, 175, 55, 0.45);
+    }
+
+    .gold-btn:active {
+      transform: scale(0.98);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Ambient Glows -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-royal/20 rounded-full blur-[130px]"></div>
+    <div class="absolute top-1/3 -right-32 w-96 h-96 bg-gold/10 rounded-full blur-[140px]"></div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY HEADER & NAVIGATION                                            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-obsidian/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold/25 via-royal/25 to-obsidian border border-gold/40 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L14.8 8.5L22 9.2L16.5 13.9L18.2 21L12 17.3L5.8 21L7.5 13.9L2 9.2L9.2 8.5L12 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif text-base sm:text-xl font-bold tracking-wide gold-gradient-text block leading-none">NOIR & GOLD FEASTS</span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-zinc-400 font-medium">December Exclusive</span>
+        </div>
+      </a>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button type="button" data-action="open-prompts" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-white/[0.05] hover:bg-white/[0.1] text-zinc-200 border border-white/[0.1] transition">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span class="hidden sm:inline">AI Photo Prompts</span>
+          <span class="sm:hidden">Prompts</span>
+        </button>
+
+        <button type="button" data-action="open-cart" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-gold/40 text-sm font-semibold text-white transition">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="hidden sm:inline text-zinc-200">Bag</span>
+          <span id="header-cart-total" class="text-gold font-bold">₦0</span>
+          <span id="header-cart-count" class="px-2 py-0.5 text-xs font-bold rounded-full bg-gold text-obsidian">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Section Anchor Navigation Bar -->
+    <div class="border-t border-white/[0.06] bg-zinc-950/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <a href="#section-mains" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-gold text-obsidian shrink-0">Signature Mains</a>
+        <a href="#section-platter" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/[0.05] hover:bg-white/[0.12] text-zinc-200 border border-white/[0.08] shrink-0 transition">Platter Package</a>
+        <a href="#section-proteins" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/[0.05] hover:bg-white/[0.12] text-zinc-200 border border-white/[0.08] shrink-0 transition">Proteins</a>
+        <a href="#section-sides" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/[0.05] hover:bg-white/[0.12] text-zinc-200 border border-white/[0.08] shrink-0 transition">Sides</a>
+        <a href="#section-drinks" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/[0.05] hover:bg-white/[0.12] text-zinc-200 border border-white/[0.08] shrink-0 transition">Drinks & Pouches</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO BANNER                                                           -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative z-10 pt-8 pb-6 sm:pt-12 sm:pb-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-royal/20 via-gold/15 to-royal/20 border border-gold/30 mb-4">
+        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+        <span class="text-xs font-semibold tracking-[0.2em] uppercase text-gold-light">DECEMBER EXCLUSIVE MENU</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight leading-[1.15] text-white mb-5">
+        NOIR & GOLD FEASTS <span class="gold-gradient-text italic block sm:inline">December Exclusive</span>
+      </h1>
+
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a href="#section-mains" class="gold-btn px-6 py-3 rounded-xl font-bold text-sm tracking-wide inline-flex items-center gap-2 shadow-lg">
+          <span>Pre-Order for December</span>
+        </a>
+        <a href="https://wa.me/message/23CO2VO5OCU7D1" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl font-semibold text-sm bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 inline-flex items-center gap-2 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>WhatsApp Concierge</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN MENU CONTAINER (ALL ITEMS STATICALLY RENDERED IN HTML)           -->
+  <!-- ===================================================================== -->
+  <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-32 space-y-16">
+
+    <!-- =================================================================== -->
+    <!-- SECTION 1: SIGNATURE MAINS                                          -->
+    <!-- =================================================================== -->
+    <section id="section-mains" class="scroll-mt-32">
+      <div class="flex items-end justify-between border-b border-white/[0.08] pb-3.5 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold">01 • Main Course</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Signature Mains</h2>
+        </div>
+        <span class="text-xs text-zinc-400">6 Dishes</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- 1. Penne Pasta -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80" alt="Penne Pasta" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Penne Pasta</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦8,500</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Penne Pasta</h3>
+              <!-- Base Selector -->
+              <div class="mt-3">
+                <span class="block text-[11px] uppercase tracking-wider text-zinc-400 font-semibold mb-1.5">Select Sauce Base</span>
+                <div class="grid grid-cols-2 gap-1.5" data-option-group="penne-sauce">
+                  <button type="button" data-option-btn data-value="Arrabbiata Sauce" class="active-opt py-2 px-2.5 rounded-xl text-xs font-semibold border border-gold bg-gold/20 text-gold-light transition">Arrabbiata Sauce</button>
+                  <button type="button" data-option-btn data-value="Creamy Alfredo" class="py-2 px-2.5 rounded-xl text-xs font-semibold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">Creamy Alfredo</button>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="penne-pasta" data-name="Penne Pasta" data-price="8500" data-opt-group="penne-sauce" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Penne Pasta" data-price="8500" data-opt-group="penne-sauce" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Stir Fry Spag -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80" alt="Stir Fry Spag" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Stir Fry Spag</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦7,500</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Stir Fry Spag</h3>
+              <div class="mt-3">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/[0.08] text-[11px] font-medium text-zinc-300">Wok-Tossed Special</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="stir-fry-spag" data-name="Stir Fry Spag" data-price="7500" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Stir Fry Spag" data-price="7500" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Basmati Rice & Sauce -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80" alt="Basmati Rice & Sauce" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Basmati Rice & Sauce</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦11,500</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Basmati Rice & Sauce</h3>
+              <!-- Sauce Selector -->
+              <div class="mt-3">
+                <span class="block text-[11px] uppercase tracking-wider text-zinc-400 font-semibold mb-1.5">Select Sauce</span>
+                <div class="grid grid-cols-2 gap-1.5" data-option-group="basmati-sauce">
+                  <button type="button" data-option-btn data-value="Chicken Curry Sauce" class="active-opt py-2 px-2 rounded-xl text-[11px] font-semibold border border-gold bg-gold/20 text-gold-light transition">Chicken Curry Sauce</button>
+                  <button type="button" data-option-btn data-value="Native Peppered Sauce" class="py-2 px-2 rounded-xl text-[11px] font-semibold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">Native Peppered Sauce</button>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="basmati-rice" data-name="Basmati Rice & Sauce" data-price="11500" data-opt-group="basmati-sauce" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Basmati Rice & Sauce" data-price="11500" data-opt-group="basmati-sauce" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Jollof Rice & Fried Rice Combo -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1664993101841-036f189719b6?auto=format&fit=crop&w=800&q=80" alt="Jollof Rice & Fried Rice Combo" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Jollof & Fried Rice Combo</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦8,000</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Jollof Rice & Fried Rice Combo</h3>
+              <div class="mt-3">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/[0.08] text-[11px] font-medium text-zinc-300">Half Smoky Jollof • Half Fried Rice</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="jollof-fried-combo" data-name="Jollof Rice & Fried Rice Combo" data-price="8000" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Jollof Rice & Fried Rice Combo" data-price="8000" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Special Fried Rice -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80" alt="Special Fried Rice" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Special Fried Rice</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦8,500</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Special Fried Rice</h3>
+              <div class="mt-3">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/[0.08] text-[11px] font-medium text-zinc-300">Festive Rich Garnish</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="special-fried-rice" data-name="Special Fried Rice" data-price="8500" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Special Fried Rice" data-price="8500" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Sandwich -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[16/10] bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="Sandwich" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+            <div class="hidden absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 flex items-center justify-center text-gold font-serif text-lg">Sandwich</div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-gold/40 text-gold font-bold text-sm">₦7,000</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-white">Sandwich</h3>
+              <div class="mt-3">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/[0.08] text-[11px] font-medium text-zinc-300">Toasted Club Stack</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-action="customize-main" data-id="sandwich" data-name="Sandwich" data-price="7000" class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] text-white transition">Customize</button>
+              <button type="button" data-action="quick-add-main" data-name="Sandwich" data-price="7000" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 2: PLATTER PACKAGE SPOTLIGHT CARD                           -->
+    <!-- =================================================================== -->
+    <section id="section-platter" class="scroll-mt-32">
+      <div class="flex items-end justify-between border-b border-white/[0.08] pb-3.5 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold">02 • Signature Feast Box</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Platter Package</h2>
+        </div>
+        <span class="text-xs text-zinc-400">December Exclusive</span>
+      </div>
+
+      <div class="royal-platter-card rounded-3xl p-6 sm:p-8 lg:p-10 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <!-- Platter Photo -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl overflow-hidden border border-gold/35 aspect-[4/3] bg-zinc-900">
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Platter Package" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+              <div class="hidden absolute inset-0 bg-gradient-to-br from-[#231738] via-[#15121E] to-[#2B200D] flex flex-col items-center justify-center p-6 text-center">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold font-semibold">December Exclusive</span>
+                <p class="font-serif text-2xl text-white mt-1">Platter Package</p>
+              </div>
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3.5 py-2 rounded-xl bg-black/75 backdrop-blur-md border border-white/10">
+                <span class="text-xs font-semibold text-gold-light">★ Complete Feast</span>
+                <span class="text-xs font-bold text-white">2 Custom Pouches Included</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Platter Configuration -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Platter Package</h3>
+              <span class="font-serif text-3xl sm:text-4xl font-bold text-gold">₦165,000</span>
+            </div>
+
+            <!-- Included Item Tags (Zero prose description) -->
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs font-semibold text-zinc-200">Seafood Fried Rice</span>
+              <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs font-semibold text-zinc-200">Special Jollof Rice</span>
+              <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs font-semibold text-zinc-200">Stir-Fried Spag</span>
+              <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs font-semibold text-zinc-200">Pepper Beef</span>
+              <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs font-semibold text-zinc-200">Dodo</span>
+            </div>
+
+            <!-- Interactive Selectors -->
+            <div class="bg-white/[0.03] border border-white/[0.08] rounded-2xl p-4 space-y-4">
+              <!-- Selector 1: Choose 2 Optional Sides -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-zinc-300">Choose 2 Optional Sides:</span>
+                  <span id="platter-sides-count" class="text-xs font-bold text-gold">2 / 2 Selected</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2" id="platter-sides-group">
+                  <button type="button" data-platter-side="Plantain" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-gold bg-gold/20 text-gold-light transition">✓ Plantain</button>
+                  <button type="button" data-platter-side="Salad" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-gold bg-gold/20 text-gold-light transition">✓ Salad</button>
+                  <button type="button" data-platter-side="Moi-Moi" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">Moi-Moi</button>
+                </div>
+              </div>
+
+              <!-- Selector 2: Choose 2 Special Customized Pouches -->
+              <div class="pt-3 border-t border-white/[0.08]">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-zinc-300">Choose 2 Special Customized Pouches:</span>
+                  <span class="text-[11px] font-semibold text-purple-300">Cocktail / Mocktail</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="platter-pouch-group">
+                  <button type="button" data-platter-pouch="2x Cocktail" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-royal bg-royal/30 text-white transition">2x Cocktail</button>
+                  <button type="button" data-platter-pouch="2x Mocktail" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">2x Mocktail</button>
+                  <button type="button" data-platter-pouch="1x Cocktail + 1x Mocktail" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">1x Cocktail + 1x Mocktail</button>
+                </div>
+              </div>
+
+              <!-- Optional Custom Pouch Label -->
+              <div class="pt-3 border-t border-white/[0.08]">
+                <label for="platter-pouch-label" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5">Custom Pouch Label (Optional):</label>
+                <input type="text" id="platter-pouch-label" placeholder="e.g. Detty December • VIP Table" class="w-full px-3.5 py-2.5 rounded-xl bg-black/50 border border-white/[0.1] text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+              </div>
+            </div>
+
+            <button type="button" data-action="add-platter" class="gold-btn w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm tracking-wide inline-flex items-center justify-center gap-2.5 shadow-lg">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+              <span>Add Platter to Bag — ₦165,000</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: PROTEINS                                                 -->
+    <!-- =================================================================== -->
+    <section id="section-proteins" class="scroll-mt-32">
+      <div class="flex items-end justify-between border-b border-white/[0.08] pb-3.5 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold">03 • Add-On Proteins</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Proteins</h2>
+        </div>
+        <span class="text-xs text-zinc-400">4 Options</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Egg -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-xl">🥚</div>
+            <span class="font-serif text-xl font-bold text-gold">₦800</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Egg</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Egg" data-price="800" data-category="Protein" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Chicken -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-xl">🍗</div>
+            <span class="font-serif text-xl font-bold text-gold">₦2,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Chicken</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Chicken" data-price="2000" data-category="Protein" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Turkey -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-xl">🍖</div>
+            <span class="font-serif text-xl font-bold text-gold">₦3,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Turkey</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Turkey" data-price="3000" data-category="Protein" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Croaker Fish -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-xl">🐟</div>
+            <span class="font-serif text-xl font-bold text-gold">₦3,500</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Croaker Fish</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Croaker Fish" data-price="3500" data-category="Protein" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 4: SIDES                                                    -->
+    <!-- =================================================================== -->
+    <section id="section-sides" class="scroll-mt-32">
+      <div class="flex items-end justify-between border-b border-white/[0.08] pb-3.5 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold">04 • Accompaniments</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Sides</h2>
+        </div>
+        <span class="text-xs text-zinc-400">4 Options</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Plantain -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-xl">🍌</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Plantain</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Plantain" data-price="1000" data-category="Side" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Coleslaw (Regular ₦800 / Large ₦1,200) -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4" id="coleslaw-card">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-xl">🥗</div>
+            <span id="coleslaw-price-display" class="font-serif text-xl font-bold text-gold">₦800</span>
+          </div>
+          <div class="space-y-2.5">
+            <h3 class="font-serif text-lg font-bold text-white">Coleslaw</h3>
+            <div class="grid grid-cols-2 gap-1.5" id="coleslaw-size-group">
+              <button type="button" data-coleslaw-size="Regular" data-coleslaw-price="800" class="py-1.5 px-2 rounded-lg text-[11px] font-bold border border-gold bg-gold/20 text-gold-light transition">Regular • ₦800</button>
+              <button type="button" data-coleslaw-size="Large" data-coleslaw-price="1200" class="py-1.5 px-2 rounded-lg text-[11px] font-bold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">Large • ₦1,200</button>
+            </div>
+          </div>
+          <button type="button" data-action="add-coleslaw" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Veggie Salad -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-xl">🥬</div>
+            <span class="font-serif text-xl font-bold text-gold">₦2,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Veggie Salad</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Veggie Salad" data-price="2000" data-category="Side" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Moi Moi -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-xl">🍲</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Moi Moi</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Moi Moi" data-price="1000" data-category="Side" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 5: DRINKS & SPECIAL CUSTOMIZED POUCHES                      -->
+    <!-- =================================================================== -->
+    <section id="section-drinks" class="scroll-mt-32">
+      <div class="flex items-end justify-between border-b border-white/[0.08] pb-3.5 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold">05 • Refreshments & Signature Pouches</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Drinks & Special Customized Pouches</h2>
+        </div>
+        <span class="text-xs text-zinc-400">6 Options</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Special Customized Pouch (Featured Drink Card) -->
+        <article class="glass-card border-royal/50 rounded-2xl p-5 flex flex-col justify-between space-y-4 sm:col-span-2 lg:col-span-1 bg-gradient-to-br from-royal/15 via-zinc-950 to-zinc-950">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-royal/25 border border-royal/50 flex items-center justify-center text-xl">🍹</div>
+            <span class="font-serif text-xl font-bold text-gold">₦4,500</span>
+          </div>
+          <div class="space-y-3">
+            <h3 class="font-serif text-lg font-bold text-white">Special Customized Pouch</h3>
+            <!-- Cocktail / Mocktail Toggle -->
+            <div class="grid grid-cols-2 gap-1.5" id="pouch-drink-type-group">
+              <button type="button" data-pouch-drink-type="Cocktail" class="py-2 px-3 rounded-xl text-xs font-bold border border-royal bg-royal/30 text-white transition">Cocktail</button>
+              <button type="button" data-pouch-drink-type="Mocktail" class="py-2 px-3 rounded-xl text-xs font-bold border border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/25 transition">Mocktail</button>
+            </div>
+            <!-- Optional Custom Pouch Label -->
+            <input type="text" id="single-pouch-label" placeholder="Custom pouch label (optional)" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/[0.1] text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+          </div>
+          <button type="button" data-action="add-custom-pouch" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Bottle Water -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-white/[0.06] border border-white/15 flex items-center justify-center text-xl">💧</div>
+            <span class="font-serif text-xl font-bold text-gold">₦700</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Bottle Water</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Bottle Water" data-price="700" data-category="Drink" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Fanta -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-white/[0.06] border border-white/15 flex items-center justify-center text-xl">🥤</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Fanta</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Fanta" data-price="1000" data-category="Drink" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Malt -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-white/[0.06] border border-white/15 flex items-center justify-center text-xl">🍺</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,200</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Malt</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Malt" data-price="1200" data-category="Drink" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Viju Milk -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-white/[0.06] border border-white/15 flex items-center justify-center text-xl">🥛</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,500</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Viju Milk</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Viju Milk" data-price="1500" data-category="Drink" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+
+        <!-- Coke -->
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="w-11 h-11 rounded-xl bg-white/[0.06] border border-white/15 flex items-center justify-center text-xl">🥤</div>
+            <span class="font-serif text-xl font-bold text-gold">₦1,000</span>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-white">Coke</h3>
+          </div>
+          <button type="button" data-action="quick-add-item" data-name="Coke" data-price="1000" data-category="Drink" class="gold-btn w-full py-2.5 px-4 rounded-xl text-xs font-bold">+ Add to Bag</button>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Bottom Cart Bar -->
+  <div id="floating-cart-bar" class="fixed bottom-5 inset-x-4 sm:inset-x-auto sm:right-6 sm:w-[390px] z-40 transform translate-y-32 opacity-0 pointer-events-none transition-all duration-300">
+    <button type="button" data-action="open-cart" class="w-full glass-card border-gold/50 bg-zinc-950/95 p-4 rounded-2xl shadow-2xl flex items-center justify-between gap-4 group">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gold text-obsidian font-extrabold flex items-center justify-center text-base shadow-md" id="float-count">0</div>
+        <div class="text-left">
+          <p class="text-xs text-zinc-400 font-medium">View Order Bag</p>
+          <p class="text-base font-bold text-white" id="float-total">₦0</p>
+        </div>
+      </div>
+      <div class="px-4 py-2 rounded-xl bg-gold/15 border border-gold/40 text-gold text-xs font-bold uppercase tracking-wider group-hover:bg-gold group-hover:text-obsidian transition">
+        Checkout →
+      </div>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MEAL CUSTOMIZER MODAL (FOR SIGNATURE MAINS)                           -->
+  <!-- ===================================================================== -->
+  <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-card border-gold/35 rounded-3xl w-full max-w-xl max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <!-- Header -->
+      <div class="p-5 border-b border-white/[0.08] flex items-start justify-between gap-4 bg-zinc-950/80">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Meal Pairing</span>
+          <h3 id="modal-item-title" class="font-serif text-2xl font-bold text-white mt-0.5">Dish Title</h3>
+          <p id="modal-item-base-price" class="text-xs text-zinc-400 mt-0.5">Base: ₦0</p>
+        </div>
+        <button type="button" data-action="close-customizer" class="p-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-zinc-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="p-5 overflow-y-auto space-y-5 flex-1" id="customizer-modal-body">
+        <!-- Base Option Container (only shown for Penne / Basmati) -->
+        <div id="modal-base-section" class="hidden space-y-2">
+          <label class="block text-xs font-bold uppercase tracking-wider text-gold">Select Option</label>
+          <div id="modal-base-options" class="grid grid-cols-2 gap-2"></div>
+        </div>
+
+        <!-- Add Proteins -->
+        <div class="space-y-2">
+          <label class="block text-xs font-bold uppercase tracking-wider text-zinc-300">Pair Proteins</label>
+          <div class="grid grid-cols-2 gap-2" id="modal-proteins-list">
+            <button type="button" data-addon-toggle data-addon-name="Egg" data-addon-price="800" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Egg</span>
+              <span class="text-xs font-bold text-gold">+₦800</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Chicken" data-addon-price="2000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Chicken</span>
+              <span class="text-xs font-bold text-gold">+₦2,000</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Turkey" data-addon-price="3000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Turkey</span>
+              <span class="text-xs font-bold text-gold">+₦3,000</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Croaker Fish" data-addon-price="3500" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Croaker Fish</span>
+              <span class="text-xs font-bold text-gold">+₦3,500</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Add Sides -->
+        <div class="space-y-2">
+          <label class="block text-xs font-bold uppercase tracking-wider text-zinc-300">Pair Sides</label>
+          <div class="grid grid-cols-2 gap-2" id="modal-sides-list">
+            <button type="button" data-addon-toggle data-addon-name="Plantain" data-addon-price="1000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Plantain</span>
+              <span class="text-xs font-bold text-gold">+₦1,000</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Coleslaw (Regular)" data-addon-price="800" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Coleslaw (Reg)</span>
+              <span class="text-xs font-bold text-gold">+₦800</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Coleslaw (Large)" data-addon-price="1200" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Coleslaw (Large)</span>
+              <span class="text-xs font-bold text-gold">+₦1,200</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Veggie Salad" data-addon-price="2000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Veggie Salad</span>
+              <span class="text-xs font-bold text-gold">+₦2,000</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Moi Moi" data-addon-price="1000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition col-span-2 sm:col-span-1">
+              <span class="text-xs font-semibold text-white">Moi Moi</span>
+              <span class="text-xs font-bold text-gold">+₦1,000</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Add Drinks & Special Pouches -->
+        <div class="space-y-2">
+          <label class="block text-xs font-bold uppercase tracking-wider text-zinc-300">Pair Drinks & Special Pouches</label>
+          <div class="grid grid-cols-2 gap-2" id="modal-drinks-list">
+            <button type="button" data-addon-toggle data-addon-name="Special Customized Pouch (Cocktail)" data-addon-price="4500" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Pouch (Cocktail)</span>
+              <span class="text-xs font-bold text-gold">+₦4,500</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Special Customized Pouch (Mocktail)" data-addon-price="4500" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Pouch (Mocktail)</span>
+              <span class="text-xs font-bold text-gold">+₦4,500</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Bottle Water" data-addon-price="700" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Bottle Water</span>
+              <span class="text-xs font-bold text-gold">+₦700</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Fanta" data-addon-price="1000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Fanta</span>
+              <span class="text-xs font-bold text-gold">+₦1,000</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Malt" data-addon-price="1200" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Malt</span>
+              <span class="text-xs font-bold text-gold">+₦1,200</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Viju Milk" data-addon-price="1500" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Viju Milk</span>
+              <span class="text-xs font-bold text-gold">+₦1,500</span>
+            </button>
+            <button type="button" data-addon-toggle data-addon-name="Coke" data-addon-price="1000" class="p-3 rounded-xl border border-white/10 bg-white/[0.03] hover:border-white/25 text-left flex items-center justify-between transition">
+              <span class="text-xs font-semibold text-white">Coke</span>
+              <span class="text-xs font-bold text-gold">+₦1,000</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="p-5 border-t border-white/[0.08] bg-zinc-950/90 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 bg-white/[0.06] border border-white/[0.1] rounded-xl p-1.5">
+          <button type="button" data-action="modal-qty-minus" class="w-8 h-8 rounded-lg bg-white/[0.06] hover:bg-white/[0.15] text-white font-bold">−</button>
+          <span id="modal-qty" class="w-6 text-center font-bold text-sm text-white">1</span>
+          <button type="button" data-action="modal-qty-plus" class="w-8 h-8 rounded-lg bg-white/[0.06] hover:bg-white/[0.15] text-white font-bold">+</button>
+        </div>
+        <button type="button" data-action="confirm-custom-add" class="gold-btn flex-1 py-3.5 px-5 rounded-xl font-bold text-sm tracking-wide flex items-center justify-center gap-2">
+          <span>Add to Bag</span>
+          <span>•</span>
+          <span id="modal-total-btn">₦0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OVER ORDER BAG DRAWER                                           -->
+  <!-- ===================================================================== -->
+  <div id="cart-drawer-backdrop" data-action="close-cart" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+
+  <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-[#0C0C0F] border-l border-white/[0.1] shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 border-b border-white/[0.08] flex items-center justify-between bg-zinc-950/90">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+        <h3 class="font-serif text-xl font-bold text-white">Your Order Bag</h3>
+      </div>
+      <button type="button" data-action="close-cart" class="p-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-zinc-300">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Drawer Content -->
+    <div class="flex-1 overflow-y-auto p-5 space-y-6">
+      <div id="cart-items-list" class="space-y-3">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Checkout Form -->
+      <div id="checkout-details-form" class="space-y-4 pt-4 border-t border-white/[0.08] hidden">
+        <h4 class="text-xs font-bold uppercase tracking-[0.18em] text-gold">Delivery Details</h4>
+
+        <div>
+          <label for="cust-name" class="block text-xs font-medium text-zinc-400 mb-1.5">Customer Name *</label>
+          <input type="text" id="cust-name" placeholder="e.g. Chidinma Adeyemi" class="w-full px-3.5 py-2.5 rounded-xl bg-white/[0.05] border border-white/[0.1] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+        </div>
+
+        <div>
+          <label for="cust-datetime" class="block text-xs font-medium text-zinc-400 mb-1.5">Delivery Date & Time *</label>
+          <input type="text" id="cust-datetime" placeholder="e.g. Dec 24, 2:00 PM" class="w-full px-3.5 py-2.5 rounded-xl bg-white/[0.05] border border-white/[0.1] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+        </div>
+
+        <div>
+          <label for="cust-address" class="block text-xs font-medium text-zinc-400 mb-1.5">Delivery Address / Lagos Zone *</label>
+          <input type="text" id="cust-address" placeholder="e.g. Lekki Phase 1, Admiralty Way..." class="w-full px-3.5 py-2.5 rounded-xl bg-white/[0.05] border border-white/[0.1] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+        </div>
+
+        <div>
+          <label for="cust-wa-phone" class="block text-xs font-medium text-zinc-400 mb-1.5">Direct WhatsApp Phone Number (for Pre-Filled Message)</label>
+          <input type="tel" id="cust-wa-phone" value="+2349044748861" placeholder="+2349044748861" class="w-full px-3.5 py-2.5 rounded-xl bg-white/[0.05] border border-white/[0.1] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold">
+        </div>
+
+        <!-- December Order Cutoff & Payment Confirmation Notice -->
+        <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-gold/40 space-y-1.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-gold shrink-0"></span>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-gold-light">December Order Cutoff & Payment Notice</p>
+          </div>
+          <p class="text-xs text-zinc-200 leading-relaxed">
+            Please place platter and feast orders at least <span class="font-semibold text-white">24–48 hours ahead</span> of your preferred December slot. Your order slot is confirmed once payment is verified on WhatsApp.
+          </p>
+        </div>
+
+        <div class="pt-2">
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="whatsapp-live-preview" class="block text-xs font-bold uppercase tracking-wider text-emerald-300">Pre-Filled WhatsApp Message Text</label>
+            <span class="text-[11px] text-zinc-400">Ready to send</span>
+          </div>
+          <textarea id="whatsapp-live-preview" rows="7" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-emerald-500/30 text-xs font-mono text-zinc-200 leading-relaxed focus:outline-none focus:border-emerald-400"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawer Footer -->
+    <div id="cart-drawer-footer" class="p-5 border-t border-white/[0.08] bg-zinc-950/95 space-y-2.5 hidden">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-zinc-400">Subtotal</span>
+        <span id="cart-subtotal" class="font-bold text-white text-lg">₦0</span>
+      </div>
+
+      <button type="button" id="whatsapp-prefilled-btn" data-action="whatsapp-prefilled-checkout" class="w-full py-3.5 px-4 rounded-xl font-bold text-sm bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Send Pre-Filled Order on WhatsApp</span>
+      </button>
+
+      <a id="whatsapp-order-btn" href="https://wa.me/message/23CO2VO5OCU7D1" target="_blank" rel="noopener noreferrer" data-action="whatsapp-checkout" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 transition flex items-center justify-center gap-2">
+        <span>Open Business Short Link (wa.me/message) + Copy</span>
+      </a>
+
+      <button type="button" data-action="copy-receipt" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.1] text-zinc-200 transition flex items-center justify-center gap-2">
+        <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+        <span>Copy Order Receipt</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- WHATSAPP FALLBACK & DIRECT LINK MODAL                                 -->
+  <!-- ===================================================================== -->
+  <div id="wa-fallback-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
+    <div class="glass-card border-emerald-500/40 rounded-3xl w-full max-w-lg max-h-[88vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="p-5 border-b border-white/[0.08] flex items-center justify-between bg-zinc-950/80">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-400">WhatsApp Fallback & Manual Send</span>
+          <h3 class="font-serif text-xl font-bold text-white">Your Order Text Is Ready</h3>
+        </div>
+        <button type="button" data-action="close-wa-fallback" class="p-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-zinc-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4">
+        <p id="wa-fallback-reason" class="text-xs text-zinc-300 leading-relaxed bg-white/[0.03] border border-white/[0.08] p-3 rounded-xl">
+          Short links (<span class="font-mono text-gold">wa.me/message/...</span>) do not always support automatic text pre-filling, or your browser blocked a new tab popup. Use the pre-filled phone link or copy and paste below.
+        </p>
+        <textarea id="wa-fallback-text" rows="8" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/[0.12] text-xs font-mono text-zinc-200 leading-relaxed focus:outline-none"></textarea>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button type="button" data-action="fallback-copy-btn" class="py-3 px-4 rounded-xl font-bold text-xs bg-white/[0.08] hover:bg-white/[0.15] border border-white/[0.15] text-white transition">
+            Copy Order Text
+          </button>
+          <a id="wa-fallback-prefilled-link" href="https://wa.me/2349044748861" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl font-bold text-xs bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-center transition">
+            Open WhatsApp (+2349044748861)
+          </a>
+        </div>
+        <a href="https://wa.me/message/23CO2VO5OCU7D1" target="_blank" rel="noopener noreferrer" class="block w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.1] text-zinc-300 text-center transition">
+          Open wa.me/message/23CO2VO5OCU7D1 (Paste Copied Text)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- AI PHOTO PROMPTS MODAL                                                -->
+  <!-- ===================================================================== -->
+  <div id="prompts-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
+    <div class="glass-card border-gold/35 rounded-3xl w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="p-5 border-b border-white/[0.08] flex items-center justify-between bg-zinc-950/80">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Studio Photography Prompts</span>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">AI Photo Prompts</h3>
+        </div>
+        <button type="button" data-action="close-prompts" class="p-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] text-zinc-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3.5 text-sm" id="prompts-list-container">
+        <!-- Studio Prompts rendered directly -->
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Penne Pasta</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of Penne Pasta in a matte black ceramic bowl, obsidian slate table, warm rim lighting, 85mm lens, shallow depth of field, 8k photorealistic" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of Penne Pasta in a matte black ceramic bowl, obsidian slate table, warm rim lighting, 85mm lens, shallow depth of field, 8k photorealistic</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Stir Fry Spag</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of Nigerian Stir Fry Spaghetti in a sleek black bowl, dark moody studio backdrop, dramatic golden rim light, 85mm macro lens, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of Nigerian Stir Fry Spaghetti in a sleek black bowl, dark moody studio backdrop, dramatic golden rim light, 85mm macro lens, 8k</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Basmati Rice & Sauce</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of Basmati Rice served alongside golden Chicken Curry Sauce and Native Peppered Sauce in matte black tableware, dark obsidian surface, warm studio lighting, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of Basmati Rice served alongside golden Chicken Curry Sauce and Native Peppered Sauce in matte black tableware, dark obsidian surface, warm studio lighting, 8k</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Jollof Rice & Fried Rice Combo</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of Nigerian Smoky Jollof Rice and Fried Rice Combo plated side by side in a matte black luxury bowl, obsidian background, warm gold rim lighting, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of Nigerian Smoky Jollof Rice and Fried Rice Combo plated side by side in a matte black luxury bowl, obsidian background, warm gold rim lighting, 8k</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Special Fried Rice</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of Nigerian Special Fried Rice in a dark stoneware bowl, moody black background, golden studio key light, crisp focus, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of Nigerian Special Fried Rice in a dark stoneware bowl, moody black background, golden studio key light, crisp focus, 8k</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Sandwich</span>
+            <button type="button" data-copy-prompt="Editorial dark-luxury food photography of a gourmet triple-decker Club Sandwich cut diagonally on a dark slate board, moody black studio backdrop, warm amber lighting, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Editorial dark-luxury food photography of a gourmet triple-decker Club Sandwich cut diagonally on a dark slate board, moody black studio backdrop, warm amber lighting, 8k</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-serif font-bold text-white">Platter Package & Special Customized Pouches</span>
+            <button type="button" data-copy-prompt="Overhead luxury catering flatlay on black marble: Nigerian feast platter with Seafood Fried Rice, Special Jollof Rice, Stir-Fried Spag, Pepper Beef, Dodo, Moi-Moi, alongside two frosted black and gold customized cocktail and mocktail drink pouches, dramatic studio lighting, 8k" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold text-gold hover:text-obsidian text-xs font-bold transition">Copy Prompt</button>
+          </div>
+          <p class="text-xs text-zinc-400 font-mono leading-relaxed">Overhead luxury catering flatlay on black marble: Nigerian feast platter with Seafood Fried Rice, Special Jollof Rice, Stir-Fried Spag, Pepper Beef, Dodo, Moi-Moi, alongside two frosted black and gold customized cocktail and mocktail drink pouches, dramatic studio lighting, 8k</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" class="fixed top-20 right-4 sm:right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="glass-card border-gold/50 bg-zinc-950/95 px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3">
+      <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+      <p id="toast-message" class="text-xs sm:text-sm font-medium text-white">Added to bag</p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT INTERACTIVITY (EVENT DELEGATION)                   -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      const WHATSAPP_URL = "https://wa.me/message/23CO2VO5OCU7D1";
+
+      // Application State
+      const state = {
+        cart: [],
+        platterSides: ["Plantain", "Salad"],
+        platterPouch: "2x Cocktail",
+        coleslawSize: "Regular",
+        coleslawPrice: 800,
+        pouchDrinkType: "Cocktail",
+        modalItem: null
+      };
+
+      // Helpers
+      function formatNaira(amount) {
+        return "₦" + Number(amount).toLocaleString("en-NG");
+      }
+
+      let toastTimer = null;
+      function showToast(message) {
+        const toast = document.getElementById("toast-notification");
+        const text = document.getElementById("toast-message");
+        if (!toast || !text) return;
+        text.textContent = message;
+        toast.classList.remove("translate-x-full", "opacity-0");
+        toast.classList.add("translate-x-0", "opacity-100");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add("translate-x-full", "opacity-0");
+          toast.classList.remove("translate-x-0", "opacity-100");
+        }, 2800);
+      }
+
+      function copyToClipboard(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (err) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      // Cart Management
+      function addToCart(item) {
+        const key = `${item.name}|${item.details || ""}|${item.unitPrice}`;
+        const existing = state.cart.find((c) => c.key === key);
+        if (existing) {
+          existing.qty += item.qty || 1;
+        } else {
+          state.cart.push({
+            key,
+            name: item.name,
+            details: item.details || "",
+            unitPrice: Number(item.unitPrice),
+            qty: item.qty || 1
+          });
+        }
+        renderCart();
+        showToast(`${item.name} added to bag`);
+      }
+
+      function renderCart() {
+        const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+        const subtotal = state.cart.reduce((sum, item) => sum + item.unitPrice * item.qty, 0);
+
+        document.getElementById("header-cart-count").textContent = totalQty;
+        document.getElementById("header-cart-total").textContent = formatNaira(subtotal);
+        document.getElementById("float-count").textContent = totalQty;
+        document.getElementById("float-total").textContent = formatNaira(subtotal);
+        document.getElementById("cart-subtotal").textContent = formatNaira(subtotal);
+
+        const floatBar = document.getElementById("floating-cart-bar");
+        if (totalQty > 0) {
+          floatBar.classList.remove("translate-y-32", "opacity-0", "pointer-events-none");
+          floatBar.classList.add("translate-y-0", "opacity-100");
+        } else {
+          floatBar.classList.add("translate-y-32", "opacity-0", "pointer-events-none");
+          floatBar.classList.remove("translate-y-0", "opacity-100");
+        }
+
+        const listEl = document.getElementById("cart-items-list");
+        const formEl = document.getElementById("checkout-details-form");
+        const footerEl = document.getElementById("cart-drawer-footer");
+
+        if (state.cart.length === 0) {
+          listEl.innerHTML = `
+            <div class="text-center py-12 px-4 rounded-2xl bg-white/[0.02] border border-white/[0.06]">
+              <p class="font-serif text-lg text-white">Your bag is empty</p>
+              <p class="text-xs text-zinc-400 mt-1">Select items from the menu to start your December order.</p>
+            </div>
+          `;
+          formEl.classList.add("hidden");
+          footerEl.classList.add("hidden");
+          syncLiveWhatsAppPreview();
+          return;
+        }
+
+        formEl.classList.remove("hidden");
+        footerEl.classList.remove("hidden");
+
+        listEl.innerHTML = state.cart
+          .map(
+            (item, idx) => `
+          <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/[0.08] space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="font-serif font-bold text-sm text-white">${item.name}</h4>
+                ${item.details ? `<p class="text-[11px] text-zinc-400 mt-0.5 leading-relaxed">${item.details}</p>` : ""}
+              </div>
+              <button type="button" data-cart-remove="${idx}" class="text-xs text-zinc-500 hover:text-red-400 px-1.5 py-0.5">✕</button>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="text-xs font-bold text-gold">${formatNaira(item.unitPrice * item.qty)}</span>
+              <div class="flex items-center gap-2 bg-black/50 border border-white/10 rounded-lg p-1">
+                <button type="button" data-cart-dec="${idx}" class="w-6 h-6 rounded bg-white/[0.06] hover:bg-white/[0.15] text-white text-xs font-bold">−</button>
+                <span class="w-5 text-center text-xs font-bold text-white">${item.qty}</span>
+                <button type="button" data-cart-inc="${idx}" class="w-6 h-6 rounded bg-white/[0.06] hover:bg-white/[0.15] text-white text-xs font-bold">+</button>
+              </div>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+
+        syncLiveWhatsAppPreview();
+      }
+
+      // Build Formatted WhatsApp Receipt
+      function buildOrderReceipt() {
+        const name = document.getElementById("cust-name").value.trim() || "Not provided yet";
+        const datetime = document.getElementById("cust-datetime").value.trim() || "Not provided yet";
+        const address = document.getElementById("cust-address").value.trim() || "Not provided yet";
+        const subtotal = state.cart.reduce((sum, item) => sum + item.unitPrice * item.qty, 0);
+
+        const lines = [
+          "NOIR & GOLD FEASTS — DECEMBER EXCLUSIVE ORDER",
+          "--------------------------------------------",
+          `Customer: ${name}`,
+          `Delivery Date/Time: ${datetime}`,
+          `Delivery Address: ${address}`,
+          "--------------------------------------------",
+          "ORDER ITEMS:"
+        ];
+
+        if (state.cart.length === 0) {
+          lines.push("(No items added yet)");
+        } else {
+          state.cart.forEach((item, i) => {
+            lines.push(`${i + 1}. ${item.name} x${item.qty} — ${formatNaira(item.unitPrice * item.qty)}`);
+            if (item.details) {
+              lines.push(`   • ${item.details}`);
+            }
+          });
+        }
+
+        lines.push("--------------------------------------------");
+        lines.push(`SUBTOTAL: ${formatNaira(subtotal)}`);
+        lines.push("NOTE: 24–48h advance notice for December platters; payment confirms slot.");
+        return lines.join("\n");
+      }
+
+      function sanitizePhoneForWa(rawPhone) {
+        const digits = (rawPhone || "").replace(/\D/g, "");
+        return digits || "2349044748861";
+      }
+
+      function buildPrefilledWaUrl(receiptText) {
+        const phoneInput = document.getElementById("cust-wa-phone");
+        const cleanPhone = sanitizePhoneForWa(phoneInput ? phoneInput.value : "2349044748861");
+        return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(receiptText)}`;
+      }
+
+      function syncLiveWhatsAppPreview() {
+        const previewEl = document.getElementById("whatsapp-live-preview");
+        const fallbackTextEl = document.getElementById("wa-fallback-text");
+        const fallbackLinkEl = document.getElementById("wa-fallback-prefilled-link");
+        const receipt = buildOrderReceipt();
+
+        if (previewEl) previewEl.value = receipt;
+        if (fallbackTextEl) fallbackTextEl.value = receipt;
+        if (fallbackLinkEl) fallbackLinkEl.href = buildPrefilledWaUrl(receipt);
+      }
+
+      function openWaFallbackModal(reasonText) {
+        syncLiveWhatsAppPreview();
+        const reasonEl = document.getElementById("wa-fallback-reason");
+        if (reasonEl && reasonText) reasonEl.textContent = reasonText;
+        const modal = document.getElementById("wa-fallback-modal");
+        if (modal) {
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      }
+
+      function closeWaFallbackModal() {
+        const modal = document.getElementById("wa-fallback-modal");
+        if (modal) {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        }
+      }
+
+      function validateCheckoutFields() {
+        const name = document.getElementById("cust-name").value.trim();
+        const datetime = document.getElementById("cust-datetime").value.trim();
+        const address = document.getElementById("cust-address").value.trim();
+        if (!name || !datetime || !address) {
+          showToast("Please enter Name, Delivery Date/Time, and Address.");
+          return false;
+        }
+        return true;
+      }
+
+      // Drawer & Modal Toggles
+      function toggleCart(open) {
+        const backdrop = document.getElementById("cart-drawer-backdrop");
+        const drawer = document.getElementById("cart-drawer");
+        if (open) {
+          backdrop.classList.remove("hidden");
+          requestAnimationFrame(() => {
+            backdrop.classList.remove("opacity-0");
+            drawer.classList.remove("translate-x-full");
+          });
+        } else {
+          backdrop.classList.add("opacity-0");
+          drawer.classList.add("translate-x-full");
+          setTimeout(() => backdrop.classList.add("hidden"), 280);
+        }
+      }
+
+      function togglePromptsModal(open) {
+        const modal = document.getElementById("prompts-modal");
+        if (open) {
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        } else {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        }
+      }
+
+      // Meal Customizer Modal Logic
+      function openCustomizerModal(name, basePrice, optGroup) {
+        let selectedBase = "";
+        let baseOptions = [];
+        if (optGroup) {
+          const groupEl = document.querySelector(`[data-option-group="${optGroup}"]`);
+          if (groupEl) {
+            baseOptions = Array.from(groupEl.querySelectorAll("[data-option-btn]")).map((b) => b.dataset.value);
+            const activeBtn = groupEl.querySelector(".active-opt");
+            selectedBase = activeBtn ? activeBtn.dataset.value : baseOptions[0];
+          }
+        }
+
+        state.modalItem = {
+          name,
+          basePrice: Number(basePrice),
+          selectedBase,
+          baseOptions,
+          addons: [],
+          qty: 1
+        };
+
+        document.getElementById("modal-item-title").textContent = name;
+        document.getElementById("modal-item-base-price").textContent = `Base Price: ${formatNaira(basePrice)}`;
+        document.getElementById("modal-qty").textContent = "1";
+
+        // Reset addon buttons
+        document.querySelectorAll("[data-addon-toggle]").forEach((btn) => {
+          btn.classList.remove("border-gold", "bg-gold/20");
+          btn.classList.add("border-white/10", "bg-white/[0.03]");
+        });
+
+        // Base options section
+        const baseSec = document.getElementById("modal-base-section");
+        const baseOptsEl = document.getElementById("modal-base-options");
+        if (baseOptions.length > 0) {
+          baseSec.classList.remove("hidden");
+          baseOptsEl.innerHTML = baseOptions
+            .map(
+              (opt) => `
+            <button type="button" data-modal-base-val="${opt}" class="py-2.5 px-3 rounded-xl text-xs font-bold border transition ${
+                opt === selectedBase
+                  ? "border-gold bg-gold/20 text-gold-light"
+                  : "border-white/10 bg-white/[0.04] text-zinc-300"
+              }">${opt}</button>
+          `
+            )
+            .join("");
+        } else {
+          baseSec.classList.add("hidden");
+          baseOptsEl.innerHTML = "";
+        }
+
+        updateModalTotal();
+        const modal = document.getElementById("customizer-modal");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+
+      function closeCustomizerModal() {
+        const modal = document.getElementById("customizer-modal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        state.modalItem = null;
+      }
+
+      function updateModalTotal() {
+        if (!state.modalItem) return;
+        const addonsTotal = state.modalItem.addons.reduce((s, a) => s + a.price, 0);
+        const total = (state.modalItem.basePrice + addonsTotal) * state.modalItem.qty;
+        document.getElementById("modal-total-btn").textContent = formatNaira(total);
+        document.getElementById("modal-qty").textContent = state.modalItem.qty;
+      }
+
+      // Global Delegated Event Listener
+      document.addEventListener("click", function (e) {
+        const target = e.target;
+
+        // 1. Option buttons on Main Cards (Penne Sauce / Basmati Sauce)
+        const optBtn = target.closest("[data-option-btn]");
+        if (optBtn) {
+          const group = optBtn.closest("[data-option-group]");
+          group.querySelectorAll("[data-option-btn]").forEach((btn) => {
+            btn.classList.remove("active-opt", "border-gold", "bg-gold/20", "text-gold-light");
+            btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+          });
+          optBtn.classList.add("active-opt", "border-gold", "bg-gold/20", "text-gold-light");
+          optBtn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+          return;
+        }
+
+        // 2. Platter Optional Sides Selector (Pick exactly 2)
+        const sideBtn = target.closest("[data-platter-side]");
+        if (sideBtn) {
+          const side = sideBtn.dataset.platterSide;
+          const idx = state.platterSides.indexOf(side);
+          if (idx > -1) {
+            state.platterSides.splice(idx, 1);
+          } else {
+            if (state.platterSides.length >= 2) {
+              state.platterSides.shift();
+            }
+            state.platterSides.push(side);
+          }
+          document.querySelectorAll("[data-platter-side]").forEach((btn) => {
+            const val = btn.dataset.platterSide;
+            const selected = state.platterSides.includes(val);
+            btn.textContent = selected ? `✓ ${val}` : val;
+            if (selected) {
+              btn.classList.add("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            } else {
+              btn.classList.remove("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            }
+          });
+          document.getElementById("platter-sides-count").textContent = `${state.platterSides.length} / 2 Selected`;
+          return;
+        }
+
+        // 3. Platter Pouch Selector
+        const platterPouchBtn = target.closest("[data-platter-pouch]");
+        if (platterPouchBtn) {
+          state.platterPouch = platterPouchBtn.dataset.platterPouch;
+          document.querySelectorAll("[data-platter-pouch]").forEach((btn) => {
+            if (btn === platterPouchBtn) {
+              btn.classList.add("border-royal", "bg-royal/30", "text-white");
+              btn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            } else {
+              btn.classList.remove("border-royal", "bg-royal/30", "text-white");
+              btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            }
+          });
+          return;
+        }
+
+        // 4. Coleslaw Size Toggle
+        const coleslawBtn = target.closest("[data-coleslaw-size]");
+        if (coleslawBtn) {
+          state.coleslawSize = coleslawBtn.dataset.coleslawSize;
+          state.coleslawPrice = Number(coleslawBtn.dataset.coleslawPrice);
+          document.getElementById("coleslaw-price-display").textContent = formatNaira(state.coleslawPrice);
+          document.querySelectorAll("[data-coleslaw-size]").forEach((btn) => {
+            if (btn === coleslawBtn) {
+              btn.classList.add("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            } else {
+              btn.classList.remove("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            }
+          });
+          return;
+        }
+
+        // 5. Single Custom Pouch Drink Type Toggle (Cocktail / Mocktail)
+        const pouchTypeBtn = target.closest("[data-pouch-drink-type]");
+        if (pouchTypeBtn) {
+          state.pouchDrinkType = pouchTypeBtn.dataset.pouchDrinkType;
+          document.querySelectorAll("[data-pouch-drink-type]").forEach((btn) => {
+            if (btn === pouchTypeBtn) {
+              btn.classList.add("border-royal", "bg-royal/30", "text-white");
+              btn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            } else {
+              btn.classList.remove("border-royal", "bg-royal/30", "text-white");
+              btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            }
+          });
+          return;
+        }
+
+        // 6. Modal Base Option Selection
+        const modalBaseBtn = target.closest("[data-modal-base-val]");
+        if (modalBaseBtn && state.modalItem) {
+          state.modalItem.selectedBase = modalBaseBtn.dataset.modalBaseVal;
+          document.querySelectorAll("[data-modal-base-val]").forEach((btn) => {
+            if (btn === modalBaseBtn) {
+              btn.classList.add("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.remove("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            } else {
+              btn.classList.remove("border-gold", "bg-gold/20", "text-gold-light");
+              btn.classList.add("border-white/10", "bg-white/[0.04]", "text-zinc-300");
+            }
+          });
+          return;
+        }
+
+        // 7. Modal Addon Toggle
+        const addonBtn = target.closest("[data-addon-toggle]");
+        if (addonBtn && state.modalItem) {
+          const addonName = addonBtn.dataset.addonName;
+          const addonPrice = Number(addonBtn.dataset.addonPrice);
+          const idx = state.modalItem.addons.findIndex((a) => a.name === addonName);
+          if (idx > -1) {
+            state.modalItem.addons.splice(idx, 1);
+            addonBtn.classList.remove("border-gold", "bg-gold/20");
+            addonBtn.classList.add("border-white/10", "bg-white/[0.03]");
+          } else {
+            state.modalItem.addons.push({ name: addonName, price: addonPrice });
+            addonBtn.classList.add("border-gold", "bg-gold/20");
+            addonBtn.classList.remove("border-white/10", "bg-white/[0.03]");
+          }
+          updateModalTotal();
+          return;
+        }
+
+        // 8. Cart Quantity / Remove Actions
+        const incBtn = target.closest("[data-cart-inc]");
+        if (incBtn) {
+          const idx = Number(incBtn.dataset.cartInc);
+          if (state.cart[idx]) {
+            state.cart[idx].qty += 1;
+            renderCart();
+          }
+          return;
+        }
+
+        const decBtn = target.closest("[data-cart-dec]");
+        if (decBtn) {
+          const idx = Number(decBtn.dataset.cartDec);
+          if (state.cart[idx]) {
+            state.cart[idx].qty -= 1;
+            if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+            renderCart();
+          }
+          return;
+        }
+
+        const remBtn = target.closest("[data-cart-remove]");
+        if (remBtn) {
+          const idx = Number(remBtn.dataset.cartRemove);
+          state.cart.splice(idx, 1);
+          renderCart();
+          return;
+        }
+
+        // 9. Copy AI Photo Prompt
+        const copyPromptBtn = target.closest("[data-copy-prompt]");
+        if (copyPromptBtn) {
+          const promptText = copyPromptBtn.dataset.copyPrompt;
+          if (copyToClipboard(promptText)) {
+            showToast("AI Photo Prompt copied!");
+          }
+          return;
+        }
+
+        // 10. Named Actions
+        const actionEl = target.closest("[data-action]");
+        if (!actionEl) return;
+        const action = actionEl.dataset.action;
+
+        if (action === "quick-add-main") {
+          const name = actionEl.dataset.name;
+          const price = Number(actionEl.dataset.price);
+          const optGroup = actionEl.dataset.optGroup;
+          let details = "";
+          if (optGroup) {
+            const activeOpt = document.querySelector(`[data-option-group="${optGroup}"] .active-opt`);
+            if (activeOpt) details = activeOpt.dataset.value;
+          }
+          addToCart({ name, unitPrice: price, details, qty: 1 });
+        } else if (action === "customize-main") {
+          openCustomizerModal(actionEl.dataset.name, actionEl.dataset.price, actionEl.dataset.optGroup);
+        } else if (action === "add-platter") {
+          if (state.platterSides.length < 2) {
+            showToast("Please select 2 optional sides for the platter.");
+            return;
+          }
+          const label = document.getElementById("platter-pouch-label").value.trim();
+          const detailsParts = [
+            "Seafood Fried Rice, Special Jollof Rice, Stir-Fried Spag, Pepper Beef, Dodo",
+            `Sides: ${state.platterSides.join(" & ")}`,
+            `Pouches: ${state.platterPouch}`
+          ];
+          if (label) detailsParts.push(`Pouch Label: "${label}"`);
+          addToCart({
+            name: "Platter Package",
+            unitPrice: 165000,
+            details: detailsParts.join(" | "),
+            qty: 1
+          });
+        } else if (action === "quick-add-item") {
+          addToCart({
+            name: actionEl.dataset.name,
+            unitPrice: Number(actionEl.dataset.price),
+            details: "",
+            qty: 1
+          });
+        } else if (action === "add-coleslaw") {
+          addToCart({
+            name: `Coleslaw (${state.coleslawSize})`,
+            unitPrice: state.coleslawPrice,
+            details: "",
+            qty: 1
+          });
+        } else if (action === "add-custom-pouch") {
+          const label = document.getElementById("single-pouch-label").value.trim();
+          const details = label ? `${state.pouchDrinkType} | Label: "${label}"` : state.pouchDrinkType;
+          addToCart({
+            name: "Special Customized Pouch",
+            unitPrice: 4500,
+            details,
+            qty: 1
+          });
+        } else if (action === "open-cart") {
+          toggleCart(true);
+        } else if (action === "close-cart") {
+          toggleCart(false);
+        } else if (action === "open-prompts") {
+          togglePromptsModal(true);
+        } else if (action === "close-prompts") {
+          togglePromptsModal(false);
+        } else if (action === "close-customizer") {
+          closeCustomizerModal();
+        } else if (action === "modal-qty-minus" && state.modalItem) {
+          if (state.modalItem.qty > 1) {
+            state.modalItem.qty -= 1;
+            updateModalTotal();
+          }
+        } else if (action === "modal-qty-plus" && state.modalItem) {
+          state.modalItem.qty += 1;
+          updateModalTotal();
+        } else if (action === "confirm-custom-add" && state.modalItem) {
+          const addonsTotal = state.modalItem.addons.reduce((s, a) => s + a.price, 0);
+          const unitPrice = state.modalItem.basePrice + addonsTotal;
+          const detailParts = [];
+          if (state.modalItem.selectedBase) detailParts.push(state.modalItem.selectedBase);
+          if (state.modalItem.addons.length > 0) {
+            detailParts.push("Add-ons: " + state.modalItem.addons.map((a) => a.name).join(", "));
+          }
+          addToCart({
+            name: state.modalItem.name,
+            unitPrice,
+            details: detailParts.join(" | "),
+            qty: state.modalItem.qty
+          });
+          closeCustomizerModal();
+        } else if (action === "copy-receipt") {
+          if (state.cart.length === 0) return;
+          const receipt = buildOrderReceipt();
+          if (copyToClipboard(receipt)) {
+            showToast("Order receipt copied to clipboard!");
+          }
+        } else if (action === "whatsapp-prefilled-checkout") {
+          if (state.cart.length === 0) {
+            showToast("Your order bag is empty.");
+            return;
+          }
+          if (!validateCheckoutFields()) return;
+
+          const receipt = buildOrderReceipt();
+          copyToClipboard(receipt);
+          const waUrl = buildPrefilledWaUrl(receipt);
+          const win = window.open(waUrl, "_blank", "noopener,noreferrer");
+          if (!win) {
+            openWaFallbackModal(
+              "Your browser blocked the WhatsApp popup. Your order text has been copied—click below to open WhatsApp with pre-filled text or paste manually."
+            );
+          } else {
+            showToast("Opening WhatsApp with your pre-filled order!");
+          }
+        } else if (action === "whatsapp-checkout") {
+          if (state.cart.length === 0) {
+            e.preventDefault();
+            showToast("Your order bag is empty.");
+            return;
+          }
+          if (!validateCheckoutFields()) {
+            e.preventDefault();
+            return;
+          }
+
+          const receipt = buildOrderReceipt();
+          copyToClipboard(receipt);
+          openWaFallbackModal(
+            "wa.me/message short links open your business chat without auto-filling text. Your order text is copied below—paste it into WhatsApp or use the pre-filled phone link."
+          );
+        } else if (action === "close-wa-fallback") {
+          closeWaFallbackModal();
+        } else if (action === "fallback-copy-btn") {
+          const textVal = document.getElementById("wa-fallback-text").value;
+          if (copyToClipboard(textVal)) {
+            showToast("Order text copied!");
+          }
+        }
+      });
+
+      ["cust-name", "cust-datetime", "cust-address", "cust-wa-phone"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("input", syncLiveWhatsAppPreview);
+        }
+      });
+
+      // Initialize empty cart state
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
